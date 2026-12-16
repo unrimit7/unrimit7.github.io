@@ -254,6 +254,11 @@ nav ul a:hover {
     border: 1px solid #a5f3fc;
 }
 
+.icon-cad {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+}
+
 .tool-title-row {
     display: flex;
     align-items: center;
